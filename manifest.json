@@ -1,0 +1,9 @@
+{
+  "name": "Cops Escape",
+  "short_name": "Cops Escape",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": []
+}

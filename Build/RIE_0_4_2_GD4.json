@@ -1,0 +1,16 @@
+{
+"companyName": "Ohayo",
+"productName": "Cops Escape",
+"productVersion": "0.4.3",
+"dataUrl": "RIE_0_4_2_GD4.data.unityweb",
+"wasmCodeUrl": "RIE_0_4_2_GD4.wasm.code.unityweb",
+"wasmFrameworkUrl": "RIE_0_4_2_GD4.wasm.framework.js",
+"graphicsAPI": ["WebGL 2.0","WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Light",
+"backgroundColor": "#FFFFFF",
+"cacheControl": {"default": "must-revalidate"},
+"developmentBuild": false,
+"multithreading": false,
+"unityVersion": "2019.4.36f1"
+}
